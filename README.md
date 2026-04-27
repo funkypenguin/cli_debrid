@@ -207,6 +207,8 @@ cli_debrid maintains a local database of your media collection, keeping track of
 
 ## Getting Started
 
+> Prefer not to self-host? A managed cli_debrid instance is available via [ElfHosted](https://store.elfhosted.com/product-category/streaming-bundles/?utm_source=github&utm_medium=readme&utm_campaign=cli-debrid-readme) as part of their streaming bundles, preconfigured alongside Plex and Real-Debrid (7-day trial).
+
 ### Prerequisites
 
 - Docker and Docker Compose installed on your system
